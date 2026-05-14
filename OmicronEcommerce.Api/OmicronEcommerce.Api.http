@@ -1,0 +1,6 @@
+@OmicronEcommerce.Api_HostAddress = http://localhost:5218
+
+GET {{OmicronEcommerce.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

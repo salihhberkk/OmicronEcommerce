@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Çözüm Öğeleri/">
+    <File Path="ReadMe.md" />
+  </Folder>
+  <Project Path="OmicronEcommerce.Api/OmicronEcommerce.Api.csproj" />
+  <Project Path="OmicronEcommerce.Application/OmicronEcommerce.Application.csproj" />
+  <Project Path="OmicronEcommerce.Domain/OmicronEcommerce.Domain.csproj" />
+  <Project Path="OmicronEcommerce.Infrastructure/OmicronEcommerce.Infrastructure.csproj" />
+</Solution>
